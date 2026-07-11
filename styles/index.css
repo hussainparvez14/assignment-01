@@ -98,8 +98,8 @@ nav{
     max-width: 1200;
     margin-left: 70px;
     margin-right: 70px;
-    align-items: center;
-
+    text-align: left;
+    font-family: "Inter", sans-serif;
 }
 #speakers h2 {
     text-align: center;
@@ -115,7 +115,7 @@ nav{
 }
 .speaker-card {
     border: 1px solid #ddd;
-    border-radius: 6px;
+    border-radius: 10px;
     overflow: hidden;
 }
 
@@ -145,4 +145,15 @@ nav{
     font-size: 14px;
     color: gray;
 }
-
+.pricing-heading {
+    margin-top: 100px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.pricing-heading h2{
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+.pricing-heading p{
+    color: #575757;
+}
