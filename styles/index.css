@@ -239,3 +239,106 @@ nav{
     color: white;
     border: none;
 }
+.build-challenge {
+    background-color: #0d1b2a;
+    color: white;
+    padding: 100px 0;
+}
+
+.challenge-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.challenge-label {
+    color: #4f8cff;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.challenge-content h2 {
+    font-size: 55px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.challenge-description {
+    color: #aab4c0;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 550px;
+}
+
+.challenge-stats {
+    display: flex;
+    gap: 50px;
+    margin: 40px 0;
+}
+
+.stat h3 {
+    font-size: 30px;
+    color: #4f8cff;
+}
+
+.stat p {
+    color: #aab4c0;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.challenge-btn {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.challenge-card {
+    background-color: #13263a;
+    padding: 40px;
+    border: 1px solid #263b50;
+    border-radius: 10px;
+}
+
+.card-label {
+    color: #4f8cff;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.challenge-card > h3 {
+    font-size: 28px;
+    margin: 15px 0 35px;
+}
+
+.challenge-step {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.challenge-step span {
+    color: #4f8cff;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.challenge-step h4 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.challenge-step p {
+    color: #aab4c0;
+    font-size: 14px;
+}
